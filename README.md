@@ -32,9 +32,18 @@ flutter build apk --release
 ```
 
 The APK is written to `build/app/outputs/flutter-apk/app-release.apk`.
+The submitted build is also available in [submission/app-release.apk](submission/app-release.apk).
 The generated Android project uses the Flutter template's debug signing key for
 local installation. Configure a private release key before distributing a
 production app.
 
 See [critical thinking](docs/critical_thinking.md) for the geometry and repaint
 analysis, and [device evidence](docs/device_testing.md) for testing details.
+
+To repeat the repaint comparison on a connected device, run
+`flutter run -t lib/repaint_probe.dart`. Press **Rebuild unchanged** and move the
+slider while watching the `[repaint-probe]` messages in the Flutter console.
+
+Run `flutter run -t lib/primitives_demo.dart` for the concentric-circle and
+paint-order exercises. See [micro exercises](docs/micro_exercises.md) for the
+observations.
